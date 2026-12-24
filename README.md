@@ -2,6 +2,9 @@
 
 A lightweight reference and JavaScript helper for calculating net INR payouts from UAE Dirham (AED) transfers after FX spread and transfer fees.
 
+- **Live Converter:** [AED to INR Converter](https://ekamcalculator.com/aed-to-inr-converter/)
+- **Platform:** [Ekam Calculator](https://ekamcalculator.com/)
+
 ## Formula
 - **Gross INR** = `AED * midMarketRate`
 - **Effective Rate** = `midMarketRate * (1 - spreadPercent / 100)`
